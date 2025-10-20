@@ -2,6 +2,7 @@
 A restaurant website for a made-up restaurant called Timplado. It showcases the restaurant’s menu, location, contact info, and the beautiful story of its humble beginnings. 
 
 See the website here: https://crlbien.github.io/odin-restaurant-page/
+<img width="1899" height="949" alt="image" src="https://github.com/user-attachments/assets/2af89393-8b07-4489-830d-42181af34b11" />
 
 ## Built With
 - HTML
